@@ -14,6 +14,7 @@
     "rebuild": "npm run clean && npm run build",
     "predev": "npm run build",
     "dev": "npm run -w playground dev",
+    "dev:signup": "npm run -w signup-form dev",
     "test": "npm -ws run test"
   },
   "devDependencies": {
